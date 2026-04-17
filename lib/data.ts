@@ -2,7 +2,7 @@ export interface Flower {
     id: string;
     name: string;
     scientificName: string;
-    description: string;
+    description: string;  
     imageUrl: string;
     color: string;
 }
